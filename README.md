@@ -115,11 +115,11 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** Tenant subscription and available licenses
 
-<!-- ![Tenant subscription and available licenses](images/01-tenant-subscription.png) -->
+![Tenant subscription and available licenses](images/01-tenant-subscription.png)
 
 **Evidence to capture:** Service Health overview
 
-<!-- ![Service Health overview](images/02-service-health.png) -->
+![Service Health overview](images/02-service-health.png)
 
 **Result:** Pending practical validation.
 
@@ -143,11 +143,11 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** ServiceNow developer instance
 
-<!-- ![ServiceNow developer instance](images/03-servicenow-instance.png) -->
+![ServiceNow developer instance](images/03-servicenow-instance.png)
 
 **Evidence to capture:** Company, assignment group and technician configuration
 
-<!-- ![Company, assignment group and technician configuration](images/04-servicenow-configuration.png) -->
+![Company, assignment group and technician configuration](images/04-servicenow-configuration.png)
 
 **Result:** Pending practical validation.
 
@@ -172,15 +172,15 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** Baseline users and licenses
 
-<!-- ![Baseline users and licenses](images/05-users-and-licenses.png) -->
+![Baseline users and licenses](images/05-users-and-licenses.png)
 
 **Evidence to capture:** Groups and shared mailbox configuration
 
-<!-- ![Groups and shared mailbox configuration](images/06-groups-and-mailbox.png) -->
+![Groups and shared mailbox configuration](images/06-groups-and-mailbox.png)
 
 **Evidence to capture:** Working employee application baseline
 
-<!-- ![Working employee application baseline](images/07-application-baseline.png) -->
+![Working employee application baseline](images/07-application-baseline.png)
 
 **Result:** Pending practical validation.
 
@@ -232,7 +232,7 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** New employee account and license
 
-<!-- ![New employee account and license](images/08-onboarding-account.png) -->
+![New employee account and license](images/08-onboarding-account.png)
 
 <h4>
   <img src="https://img.shields.io/badge/VERIFICATION-228B22?style=for-the-badge" alt="Verification"/>
@@ -247,7 +247,7 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** Employee application access
 
-<!-- ![Employee application access](images/09-onboarding-verification.png) -->
+![Employee application access](images/09-onboarding-verification.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_DOCUMENTATION-003366?style=for-the-badge" alt="ServiceNow documentation"/>
@@ -255,7 +255,7 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** Onboarding request record
 
-<!-- ![Onboarding request record](images/10-onboarding-ticket.png) -->
+![Onboarding request record](images/10-onboarding-ticket.png)
 
 **Actual findings and root cause:** Pending investigation.
 
@@ -295,7 +295,7 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** Employee service access failure
 
-<!-- ![Employee service access failure](images/11-license-symptom.png) -->
+![Employee service access failure](images/11-license-symptom.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -313,7 +313,7 @@ Winter is coming, but hopefully the mailboxes will be ready first.
 
 **Evidence to capture:** License and service plan investigation
 
-<!-- ![License and service plan investigation](images/12-license-diagnosis.png) -->
+![License and service plan investigation](images/12-license-diagnosis.png)
 
 <h4>
   <img src="https://img.shields.io/badge/ROOT_CAUSE-7952B3?style=for-the-badge" alt="Root cause"/>
@@ -339,7 +339,7 @@ Restore the original approved service entitlement and allow sufficient provision
 
 **Evidence to capture:** Restored access and ticket resolution
 
-<!-- ![Restored access and ticket resolution](images/13-license-restored.png) -->
+![Restored access and ticket resolution](images/13-license-restored.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -381,7 +381,7 @@ Restore the original approved service entitlement and allow sufficient provision
 
 **Evidence to capture:** Outlook connection symptom
 
-<!-- ![Outlook connection symptom](images/14-outlook-symptom.png) -->
+![Outlook connection symptom](images/14-outlook-symptom.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -410,7 +410,7 @@ To investigate email delivery separately from Outlook connectivity:
 
 **Evidence to capture:** Message trace investigation
 
-<!-- ![Message trace investigation](images/15-exchange-message-trace.png) -->
+![Message trace investigation](images/15-exchange-message-trace.png)
 
 <h4>
   <img src="https://img.shields.io/badge/ROOT_CAUSE-7952B3?style=for-the-badge" alt="Root cause"/>
@@ -438,7 +438,7 @@ Apply the appropriate client-side correction based on the investigation. Disting
 
 **Evidence to capture:** Verified Outlook connectivity and email delivery
 
-<!-- ![Verified Outlook connectivity and email delivery](images/16-outlook-restored.png) -->
+![Verified Outlook connectivity and email delivery](images/16-outlook-restored.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -481,7 +481,7 @@ Apply the appropriate client-side correction based on the investigation. Disting
 
 **Evidence to capture:** Shared mailbox sending symptom
 
-<!-- ![Shared mailbox sending symptom](images/17-mailbox-permission-symptom.png) -->
+![Shared mailbox sending symptom](images/17-mailbox-permission-symptom.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -508,7 +508,7 @@ Full Access does not automatically grant permission to send messages from a shar
 
 **Evidence to capture:** Mailbox delegation investigation and correction
 
-<!-- ![Mailbox delegation investigation and correction](images/18-mailbox-delegation.png) -->
+![Mailbox delegation investigation and correction](images/18-mailbox-delegation.png)
 
 <h4>
   <img src="https://img.shields.io/badge/ROOT_CAUSE-7952B3?style=for-the-badge" alt="Root cause"/>
@@ -536,7 +536,7 @@ Grant only the approved mailbox delegation permission and allow sufficient time 
 
 **Evidence to capture:** Successful shared mailbox sending
 
-<!-- ![Successful shared mailbox sending](images/19-mailbox-verification.png) -->
+![Successful shared mailbox sending](images/19-mailbox-verification.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -579,7 +579,7 @@ Grant only the approved mailbox delegation permission and allow sufficient time 
 
 **Evidence to capture:** Missing team access
 
-<!-- ![Missing team access](images/20-teams-access-symptom.png) -->
+![Missing team access](images/20-teams-access-symptom.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -597,7 +597,7 @@ Grant only the approved mailbox delegation permission and allow sufficient time 
 
 **Evidence to capture:** Team membership investigation
 
-<!-- ![Team membership investigation](images/21-teams-membership.png) -->
+![Team membership investigation](images/21-teams-membership.png)
 
 <h4>
   <img src="https://img.shields.io/badge/ROOT_CAUSE-7952B3?style=for-the-badge" alt="Root cause"/>
@@ -624,7 +624,7 @@ Restore the employee's approved team membership and allow the change to propagat
 
 **Evidence to capture:** Restored Teams access
 
-<!-- ![Restored Teams access](images/22-teams-restored.png) -->
+![Restored Teams access](images/22-teams-restored.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -667,7 +667,7 @@ Restore the employee's approved team membership and allow the change to propagat
 
 **Evidence to capture:** SharePoint access denied
 
-<!-- ![SharePoint access denied](images/23-sharepoint-access-denied.png) -->
+![SharePoint access denied](images/23-sharepoint-access-denied.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -694,7 +694,7 @@ The appropriate permission level depends on the employee's business requirements
 
 **Evidence to capture:** Permission investigation and correction
 
-<!-- ![Permission investigation and correction](images/24-sharepoint-permissions.png) -->
+![Permission investigation and correction](images/24-sharepoint-permissions.png)
 
 <h4>
   <img src="https://img.shields.io/badge/ROOT_CAUSE-7952B3?style=for-the-badge" alt="Root cause"/>
@@ -721,7 +721,7 @@ Grant the approved read access using an appropriate permission assignment. Avoid
 
 **Evidence to capture:** Authorized and unauthorized access tests
 
-<!-- ![Authorized and unauthorized access tests](images/25-sharepoint-verification.png) -->
+![Authorized and unauthorized access tests](images/25-sharepoint-verification.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -764,7 +764,7 @@ Grant the approved read access using an appropriate permission assignment. Avoid
 
 **Evidence to capture:** Paused or failed synchronization
 
-<!-- ![Paused or failed synchronization](images/26-onedrive-sync-symptom.png) -->
+![Paused or failed synchronization](images/26-onedrive-sync-symptom.png)
 
 <h4>
   <img src="https://img.shields.io/badge/TECHNICAL_INVESTIGATION-E67E22?style=for-the-badge" alt="Technical investigation"/>
@@ -805,7 +805,7 @@ Resume synchronization and monitor the OneDrive client for successful completion
 
 **Evidence to capture:** Restored synchronization and cloud file
 
-<!-- ![Restored synchronization and cloud file](images/27-onedrive-sync-restored.png) -->
+![Restored synchronization and cloud file](images/27-onedrive-sync-restored.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_RESOLUTION-003366?style=for-the-badge" alt="ServiceNow resolution"/>
@@ -869,7 +869,7 @@ Resume synchronization and monitor the OneDrive client for successful completion
 
 **Evidence to capture:** Blocked sign-in and access changes
 
-<!-- ![Blocked sign-in and access changes](images/28-offboarding-account.png) -->
+![Blocked sign-in and access changes](images/28-offboarding-account.png)
 
 <h4>
   <img src="https://img.shields.io/badge/VERIFICATION-228B22?style=for-the-badge" alt="Verification"/>
@@ -887,7 +887,7 @@ Session revocation does not necessarily terminate every existing session immedia
 
 **Evidence to capture:** Offboarding verification and request record
 
-<!-- ![Offboarding verification and request record](images/29-offboarding-verification.png) -->
+![Offboarding verification and request record](images/29-offboarding-verification.png)
 
 <h4>
   <img src="https://img.shields.io/badge/SERVICENOW_DOCUMENTATION-003366?style=for-the-badge" alt="ServiceNow documentation"/>
@@ -958,7 +958,7 @@ The M365 identifiers are internal lab references. Actual ServiceNow record numbe
 
 **Evidence to capture:** ServiceNow ticket list and final states
 
-<!-- ![ServiceNow ticket list and final states](images/30-final-ticket-review.png) -->
+![ServiceNow ticket list and final states](images/30-final-ticket-review.png)
 
 ### Knowledge Base Article
 
@@ -988,7 +988,7 @@ The article will be based on the verified licensing incident and will document:
 
 **Evidence to capture:** Licensing troubleshooting knowledge article
 
-<!-- ![Licensing troubleshooting knowledge article](images/31-knowledge-article.png) -->
+![Licensing troubleshooting knowledge article](images/31-knowledge-article.png)
 
 **Result:** Pending practical validation.
 
@@ -1027,7 +1027,7 @@ Record which assessments were hands-on and which were discussion-only, the reaso
 
 ## 🔄 End-User Support Workflow
 
-The following diagram illustrates the troubleshooting methodology used throughout the project.
+The following diagram illustrates the troubleshooting methodology planned for this project.
 
 ```mermaid
 flowchart TD
@@ -1101,3 +1101,4 @@ This section will document the most useful technical discoveries, unexpected pro
 Interested in IT Support, troubleshooting, and Identity and Access Management.
 
 [LinkedIn](https://www.linkedin.com/in/daviddperalta/) | [GitHub](https://github.com/DavidDanielz)
+
